@@ -6,6 +6,6 @@
 - [공개 백서](https://leejinho970715-star.github.io/WHITE_PAPER/)
 - 본문, 표, 출처는 `index.html`에서 관리합니다.
 - 레이아웃과 인쇄 스타일은 `styles.css`에 있습니다. 목차 위치 표시와 인쇄 버튼은 `script.js`에서 동작합니다.
-- `assets/`에는 표지와 각 장의 실사풍 3D 이미지가 있습니다.
+- `assets/`에는 시작·끝표지, 장별 3D 이미지, 종이 질감, 파비콘과 소셜 공유용 이미지가 있습니다.
 
 별도 빌드 없이 `index.html`을 브라우저에서 열어 확인할 수 있습니다. GitHub Pages는 저장소 `main` 브랜치의 루트를 발행합니다.
