@@ -20,7 +20,8 @@ a{color:inherit;text-underline-offset:.24em} button{font:inherit}
 .hero-inner{width:100%;padding-block:clamp(54px,8vw,110px) 60px}
 .eyebrow{font-size:.72rem;text-transform:uppercase;letter-spacing:.18em;font-weight:700;color:var(--accent);margin:0 0 16px}.hero .eyebrow{color:#f3c49c;display:flex;align-items:center;gap:14px}.hero .eyebrow::before{content:"";width:27px;height:1px;background:currentColor}
 h1,h2,h3,p{margin-top:0}
-h1,h2{font-family:var(--serif);letter-spacing:-.06em} h1{font-size:clamp(2.3rem,5.4vw,5.25rem);line-height:1.24;margin-bottom:25px;font-weight:600}h1 em{color:#f5d5b4;font-style:normal}
+h1,h2{font-family:var(--serif);letter-spacing:-.06em} h1{font-size:clamp(1.86rem,5.4vw,5.25rem);line-height:1.24;margin-bottom:18px;font-weight:600}
+.cover-slogan{color:#f5d5b4;font-size:clamp(.96rem,2vw,1.5rem);font-weight:600;margin:0 0 12px}
 .hero-copy{font-size:clamp(.93rem,1.3vw,1.12rem);max-width:525px;color:#ede5d8;margin-bottom:28px}
 .hero .button{background:#f6e5cd;color:#2b251c;border-color:#f6e5cd;padding:11px 17px}.hero .button:hover{background:white}
 .metrics{border-bottom:1px solid var(--rule);background:#eee9de}.metrics dl{display:grid;grid-template-columns:repeat(4,1fr);margin:0;gap:10px}.metrics dl>div{display:flex;align-items:baseline;gap:13px;padding:19px 18px;border-left:1px solid var(--rule)}.metrics dl>div:last-child{border-right:1px solid var(--rule)}.metrics dt{font-size:.79rem;color:var(--sub)}.metrics dd{margin:0;font-family:var(--serif);font-size:clamp(1.23rem,2.55vw,2.05rem);color:#653f27;line-height:1.2;white-space:nowrap}
